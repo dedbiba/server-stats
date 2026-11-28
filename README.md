@@ -1,7 +1,8 @@
 # Server Performance Stats
 
 Bash-скрипт для анализа основных показателей производительности Linux-сервера.
-Проект выполнен в рамках задания [Server Performance Stats](https://roadmap.sh) с платформы roadmap.sh.
+
+Project URL: https://roadmap.sh
 
 ## Что показывает скрипт
 - Общее использование ЦП (CPU)
