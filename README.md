@@ -2,7 +2,7 @@
 
 Bash-скрипт для анализа основных показателей производительности Linux-сервера.
 
-Project URL: https://roadmap.sh
+Project URL: [https://roadmap.sh](https://roadmap.sh/projects/server-stats)
 
 ## Что показывает скрипт
 - Общее использование ЦП (CPU)
